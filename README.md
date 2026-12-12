@@ -22,7 +22,7 @@ I turned inconsistent Excel exports into a spend analysis tool that another team
 
 I built a local-first prototype with an agent that drafts a plan, shows the proposed changes, and waits for approval. Once approved, it applies the changes and records what happened so someone can review it later.
 
-[See the approval workflow](./projects.md#workos)
+[Watch the 23-second demo](./workos-approval-demo.mp4?raw=true) · [Read the walkthrough](./projects.md#workos)
 
 ### contextOS · Local-first AI
 

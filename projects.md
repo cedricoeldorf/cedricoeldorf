@@ -18,8 +18,10 @@ After normalization, the two Northwind rows total **€2,000** under Parts. The 
 
 ## WorkOS
 
-WorkOS separates what the agent can inspect from what it can change. This example uses a fictional task and owner.
+WorkOS separates what the agent can inspect from what it can change. This recording uses the app’s built-in test planner and a fictional company.
 
-1. **Plan.** Ask the agent to assign the task “Refresh supplier list” to Sam. The agent reads the task and proposes changing its owner from unassigned to Sam.
-2. **Review and approve.** Inspect the proposed change. The task stays unassigned until the user approves the plan.
-3. **Apply and review.** WorkOS applies the approved change. The resulting task and audit entry let the user check what changed.
+[Watch the 23-second screen recording](./workos-approval-demo.mp4?raw=true)
+
+1. **Plan.** Ask WorkOS to add Cedar Demo Supply. The assistant prepares a proposed database change.
+2. **Review and approve.** The company record is absent while the plan is pending. The user reviews the proposed change and clicks **Apply**.
+3. **Verify.** WorkOS creates the company and records the action in SQLite. The video ends with the saved audit entry, including the action, result, and plan ID.
