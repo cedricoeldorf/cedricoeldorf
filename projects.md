@@ -4,6 +4,8 @@
 
 ## Spend Cube
 
+**Case study published Dec 2026**
+
 I built a spend analysis tool from Excel exports with inconsistent supplier names and category labels. The handover had to let another team check the source rows, test the transformations, and keep the mappings up to date.
 
 This example uses fictional supplier names and amounts.
@@ -17,6 +19,8 @@ This example uses fictional supplier names and amounts.
 After normalization, the two Northwind rows total **€2,000** under Parts. The source and normalized totals both come to **€2,450**. Those two figures give the next owner a quick check that the mapping combined the right rows and kept every euro.
 
 ## WorkOS
+
+**MVP built Feb 2026 · Demo recorded Dec 2026**
 
 WorkOS separates what the agent can inspect from what it can change. This recording uses the app’s built-in test planner and a fictional company.
 
