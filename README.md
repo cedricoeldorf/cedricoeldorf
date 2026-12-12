@@ -1,32 +1,37 @@
 # Cedric Oeldorf
 
-Applied AI systems, local-first tools, and public notes.
+**Project Manager and Senior AI Architect at BMW**
 
-I work on turning AI from experimentation into systems that hold up in real workflows.
+I work across project delivery, applied AI, and data systems. My projects include customer-facing products, analytics tools that teams can take over, and AI agents whose changes people can review.
 
-[Website / blog](https://coeld.io) · [LinkedIn](https://www.linkedin.com/in/cedricoeldorf) · [X / Twitter](https://x.com/cedrocino) · [Background](./resume.md)
+[Background and experience](./resume.md) · [LinkedIn](https://www.linkedin.com/in/cedricoeldorf) · [X / Twitter](https://x.com/cedrocino)
 
-## Now
+## Selected projects
 
-- Principal, Agentic AI at Bregal Unternehmerkapital, working through Growth Factors, BU's internal value-creation team.
-- Working across the fund and portfolio companies to build data and AI foundations, identify high-ROI use cases, and deploy systems that can scale.
-- Building `contextOS`, a local-first AI workspace. Think Obsidian meets VS Code with a private AI pane that can use tools and reason over files on your laptop.
-- Publishing notes, guides, and small tools at [coeld.io](https://coeld.io).
+### Munich Today · Product development
 
-## Selected work
+I started with a consumer events calendar for Munich, then built embeddable widgets for hotels, an API, and billing. The project is paused.
 
-- `contextOS` (private, in progress): a local-first workspace for files, tools, and longer-form AI reasoning.
-- [LoGANv2 / ConditionalStyleGAN](https://github.com/cedricoeldorf/ConditionalStyleGAN): published MSc research on controllable logo generation with GANs, presented at IEEE ICMLA 2019.
+### Spend Cube · Data and analytics
 
-## Previously
+I turned inconsistent Excel exports into a spend analysis tool that another team could test and take over. The anonymized example shows how messy supplier names become a consistent spend view.
 
-- Former Head of Operations Analytics, Bolt
-- ML Engineer at Ericsson
-- Data science at DataProphet
+[See the synthetic example](./projects.md#spend-cube)
 
-## Interested in
+### WorkOS · AI agents
 
-- Agent systems and evaluation
-- Local-first AI tools
-- Human-AI collaboration
-- Data platforms and operational decision support
+I built a local-first prototype with an agent that drafts a plan, shows the proposed changes, and waits for approval. Once approved, it applies the changes and records what happened so someone can review it later.
+
+[See the approval workflow](./projects.md#workos)
+
+### contextOS · Local-first AI
+
+I’m building a private desktop workspace that brings project folders, Markdown documents, and an AI assistant into one place. The assistant uses the files in the workspace as context. The project focuses on running models locally.
+
+## Published research
+
+My MSc research on controllable logo generation with GANs was presented at IEEE ICMLA 2019. [LoGANv2 / ConditionalStyleGAN](https://github.com/cedricoeldorf/ConditionalStyleGAN)
+
+## Previous roles
+
+Principal, Agentic AI at Bregal Unternehmerkapital through Growth Factors. Previously Head of Operations Analytics at Bolt, ML Engineer at Ericsson, and Data Scientist at DataProphet.

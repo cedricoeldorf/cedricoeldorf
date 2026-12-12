@@ -1,22 +1,26 @@
 # Cedric Oeldorf
 
-AI engineer working across production ML, agentic systems, data platforms, and operational AI.
+Project Manager and Senior AI Architect at BMW. My background spans production ML, AI agents, data platforms, and operations analytics.
 
-[Website / blog](https://coeld.io) · [LinkedIn](https://www.linkedin.com/in/cedricoeldorf) · [X / Twitter](https://x.com/cedrocino)
+[Selected projects](./README.md#selected-projects) · [LinkedIn](https://www.linkedin.com/in/cedricoeldorf) · [X / Twitter](https://x.com/cedrocino)
 
 ## Current role
+
+### Project Manager and Senior AI Architect
+
+BMW
+
+## Previous experience
 
 ### Principal, Agentic AI
 Bregal Unternehmerkapital, working through Growth Factors
 
 Growth Factors is Bregal Unternehmerkapital's internal value-creation team, focused on operational improvement and technology-led transformation across the portfolio.
 
-- Work hands-on with the fund and portfolio companies to turn AI from experimentation into measurable operational and EBITDA impact
-- Build the data and AI foundations, identify high-ROI use cases, and deploy systems that can scale across the portfolio
-- Design evaluation frameworks, governance guardrails, and deployment patterns for regulated or high-stakes use cases
-- Run technical AI readiness assessments used in diligence and execution planning
-
-## Previous experience
+- Worked hands-on with the fund and portfolio companies to identify AI opportunities tied to operational and EBITDA impact
+- Built data and AI foundations, identified high-ROI use cases, and deployed systems designed to scale across the portfolio
+- Designed evaluation frameworks, governance guardrails, and deployment patterns for regulated or high-stakes use cases
+- Ran technical AI readiness assessments used in diligence and execution planning
 
 ### Head of Operations Analytics
 Bolt
